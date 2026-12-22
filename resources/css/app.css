@@ -1,0 +1,87 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+    --neu-bg: #e8eef5;
+    --neu-shadow-dark: #c5cedb;
+    --neu-shadow-light: #ffffff;
+}
+
+@layer components {
+    .neu-body {
+        background-color: var(--neu-bg);
+        color: #334155;
+    }
+
+    .neu-card {
+        background-color: var(--neu-bg);
+        border-radius: 1.25rem;
+        box-shadow: 8px 8px 16px var(--neu-shadow-dark),
+            -8px -8px 16px var(--neu-shadow-light);
+        border: 1px solid rgba(255, 255, 255, 0.55);
+    }
+
+    .neu-raised-sm {
+        background-color: var(--neu-bg);
+        border-radius: 0.9rem;
+        box-shadow: 4px 4px 8px var(--neu-shadow-dark),
+            -4px -4px 8px var(--neu-shadow-light);
+        transition: all 0.2s ease;
+    }
+
+    .neu-raised-sm:hover {
+        box-shadow: 2px 2px 5px var(--neu-shadow-dark),
+            -2px -2px 5px var(--neu-shadow-light);
+    }
+
+    .neu-raised-sm:active {
+        box-shadow: inset 3px 3px 6px var(--neu-shadow-dark),
+            inset -3px -3px 6px var(--neu-shadow-light);
+    }
+
+    .neu-inset {
+        background-color: var(--neu-bg);
+        border-radius: 0.9rem;
+        box-shadow: inset 4px 4px 8px var(--neu-shadow-dark),
+            inset -4px -4px 8px var(--neu-shadow-light);
+        border: 1px solid rgba(255, 255, 255, 0.35);
+    }
+
+    .neu-inset:focus {
+        outline: none;
+        box-shadow: inset 5px 5px 10px var(--neu-shadow-dark),
+                    inset -5px -5px 10px var(--neu-shadow-light),
+                    0 0 0 2px rgba(21, 128, 61, 0.35);
+    }
+
+    .neu-btn-primary {
+        background: linear-gradient(145deg, #16a34a, #166534);
+        color: #ffffff;
+        border-radius: 0.9rem;
+        box-shadow: 5px 5px 10px var(--neu-shadow-dark),
+                    -4px -4px 8px var(--neu-shadow-light);
+        transition: all 0.2s ease;
+    }
+
+    .neu-btn-primary:hover {
+        filter: brightness(1.06);
+        transform: translateY(-1px);
+    }
+
+    .neu-btn-primary:active {
+        transform: translateY(0);
+        box-shadow: inset 3px 3px 6px rgba(10, 50, 25, 0.45);
+    }
+
+    select.neu-inset {
+        -webkit-appearance: none;
+        -moz-appearance: none;
+        appearance: none;
+        background-image: none !important;
+    }
+
+    select.neu-inset::-ms-expand {
+        display: none;
+    }
+}
